@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bella Hair Studio — Hair, Color &amp; Nails</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #33262e; line-height: 1.6; background: #fdf8fa; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { background: linear-gradient(135deg, #5b2a4a, #a34d7e); color: #fff; padding: 56px 0 48px; text-align: center; }
+  header h1 { font-size: 2.6rem; letter-spacing: 1px; }
+  header p { font-size: 1.15rem; opacity: .95; margin-top: 8px; }
+  .badge { display: inline-block; background: #f7c6dd; color: #5b2a4a; font-weight: 700; padding: 4px 14px; border-radius: 20px; font-size: .85rem; margin-bottom: 14px; }
+  .btn { display: inline-block; background: #a34d7e; color: #fff; font-weight: 700; font-size: 1.1rem; padding: 14px 28px; border-radius: 8px; text-decoration: none; margin-top: 22px; }
+  .btn:hover { background: #8c3f6c; }
+  .btn-green { background: #25d366; }
+  .btn-green:hover { background: #1eb856; }
+  .btn-outline { background: #fff; color: #5b2a4a; border: 2px solid #5b2a4a; }
+  .btn-outline:hover { background: #f7e3ee; }
+  nav { background: #33262e; padding: 10px 0; position: sticky; top: 0; }
+  nav .container { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
+  nav a { color: #f7e3ee; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: #f7c6dd; }
+  section { padding: 44px 0; }
+  h2 { font-size: 1.7rem; color: #5b2a4a; margin-bottom: 6px; text-align: center; }
+  .subtitle { text-align: center; color: #7a5f6d; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #f0dbe6; border-radius: 10px; padding: 18px 20px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .card h3 { font-size: 1.05rem; }
+  .card small { display: block; color: #7a5f6d; font-size: .85rem; }
+  .price { font-weight: 800; font-size: 1.1rem; color: #a34d7e; white-space: nowrap; }
+  .cat-title { font-size: 1.25rem; color: #5b2a4a; margin: 30px 0 14px; }
+  .cat-title:first-of-type { margin-top: 0; }
+  .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .member { background: #fff; border: 1px solid #f0dbe6; border-radius: 10px; padding: 22px; text-align: center; }
+  .member .avatar { width: 72px; height: 72px; border-radius: 50%; background: linear-gradient(135deg, #a34d7e, #e8a2c4); color: #fff; font-size: 1.6rem; font-weight: 800; line-height: 72px; margin: 0 auto 12px; }
+  .member h3 { color: #5b2a4a; }
+  .member p { color: #7a5f6d; font-size: .92rem; }
+  .info { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .info-box { background: #fff; border: 1px solid #f0dbe6; border-radius: 10px; padding: 20px; }
+  .info-box h3 { color: #5b2a4a; margin-bottom: 8px; }
+  .cta { text-align: center; background: #33262e; color: #fff; padding: 44px 20px; }
+  .cta h2 { color: #f7c6dd; }
+  .cta p { opacity: .9; margin-top: 6px; }
+  footer { text-align: center; padding: 22px 20px; color: #7a5f6d; font-size: .9rem; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 40px 0 34px; }
+    .btn { width: 100%; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="badge">Walk-ins welcome · Free consultation</span>
+    <h1>Bella Hair Studio</h1>
+    <p>Look beautiful, feel confident — hair, color and nails in one place</p>
+    <a class="btn" href="https://wa.me/15551112222?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Bella%20Hair%20Studio">Book an appointment</a>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <a href="#services">Services</a>
+    <a href="#team">Our stylists</a>
+    <a href="#info">Hours &amp; location</a>
+    <a href="https://wa.me/15551112222">Book now</a>
+  </div>
+</nav>
+
+<section id="services">
+  <div class="container">
+    <h2>Services &amp; prices</h2>
+    <p class="subtitle">Clear prices, no surprises. All services include a consultation.</p>
+
+    <h3 class="cat-title">Haircuts &amp; styling</h3>
+    <div class="grid">
+      <div class="card"><div><h3>Women's haircut</h3><small>Wash, cut and finish</small></div><span class="price">$35</span></div>
+      <div class="card"><div><h3>Men's haircut</h3><small>Wash, cut and style</small></div><span class="price">$20</span></div>
+      <div class="card"><div><h3>Kids' haircut</h3><small>Under 12 years old</small></div><span class="price">$15</span></div>
+      <div class="card"><div><h3>Blowout &amp; styling</h3><small>Smooth finish, any length</small></div><span class="price">$25</span></div>
+      <div class="card"><div><h3>Updo / special occasion</h3><small>Weddings, parties, photos</small></div><span class="price">$45</span></div>
+    </div>
+
+    <h3 class="cat-title">Color</h3>
+    <div class="grid">
+      <div class="card"><div><h3>Full color</h3><small>One shade, roots to ends</small></div><span class="price">$55</span></div>
+      <div class="card"><div><h3>Root touch-up</h3><small>Regrowth only</small></div><span class="price">$35</span></div>
+      <div class="card"><div><h3>Highlights</h3><small>Partial or full</small></div><span class="price">$70</span></div>
+      <div class="card"><div><h3>Balayage</h3><small>Hand-painted, natural blend</small></div><span class="price">$85</span></div>
+      <div class="card"><div><h3>Keratin treatment</h3><small>Smooth, frizz-free hair for weeks</small></div><span class="price">$90</span></div>
+    </div>
+
+    <h3 class="cat-title">Nails &amp; beauty</h3>
+    <div class="grid">
+      <div class="card"><div><h3>Manicure</h3><small>Shape, cuticle care and polish</small></div><span class="price">$20</span></div>
+      <div class="card"><div><h3>Pedicure</h3><small>Soak, scrub, polish</small></div><span class="price">$28</span></div>
+      <div class="card"><div><h3>Gel nails</h3><small>Long-lasting shine</small></div><span class="price">$30</span></div>
+      <div class="card"><div><h3>Brow shaping</h3><small>Threading or wax</small></div><span class="price">$12</span></div>
+      <div class="card"><div><h3>Makeup</h3><small>Day or evening look</small></div><span class="price">$40</span></div>
+      <div class="card"><div><h3>Bridal package</h3><small>Hair, makeup and trial session</small></div><span class="price">$150</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" style="background:#fff;">
+  <div class="container">
+    <h2>Our stylists</h2>
+    <p class="subtitle">Experienced, friendly, and happy to advise you.</p>
+    <div class="team">
+      <div class="member"><div class="avatar">AS</div><h3>Ana Sofia</h3><p>Founder &amp; color specialist — 10 years of experience in balayage and color correction.</p></div>
+      <div class="member"><div class="avatar">MR</div><h3>Maria Ruiz</h3><p>Senior stylist — precision cuts, updos and bridal hair.</p></div>
+      <div class="member"><div class="avatar">LC</div><h3>Lucia Chen</h3><p>Nail artist — gel, manicure, pedicure and nail art.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="container">
+    <h2>Hours &amp; location</h2>
+    <p class="subtitle">Book ahead — weekends fill up fast.</p>
+    <div class="info">
+      <div class="info-box">
+        <h3>Opening hours</h3>
+        <p>Tuesday – Friday: 9:00 – 19:00<br>
+        Saturday: 9:00 – 18:00<br>
+        Sunday: 10:00 – 15:00<br>
+        Monday: closed</p>
+      </div>
+      <div class="info-box">
+        <h3>Find us</h3>
+        <p>123 Main Street, Downtown<br>
+        Phone: (555) 111-2222<br>
+        WhatsApp: (555) 111-2222<br>
+        Email: hello@bellahairstudio.com</p>
+      </div>
+      <div class="info-box">
+        <h3>Good to know</h3>
+        <p>Free consultation before any color service.<br>
+        Cancellations are free up to 24 hours before your appointment.<br>
+        We accept cash and cards.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top: 28px;">
+      <a class="btn btn-green" href="https://wa.me/15551112222?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Bella%20Hair%20Studio">Book on WhatsApp</a>
+      <a class="btn btn-outline" href="tel:+15551112222">Call the salon</a>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Ready for a fresh look?</h2>
+  <p>Message us on WhatsApp and pick your time — we usually reply within the hour.</p>
+  <a class="btn" href="https://wa.me/15551112222?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Bella%20Hair%20Studio">Book your appointment</a>
+</div>
+
+<footer>
+  Bella Hair Studio · 123 Main Street, Downtown · (555) 111-2222 · © 2026
+</footer>
+
+</body>
+</html>

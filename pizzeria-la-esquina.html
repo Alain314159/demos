@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzería La Esquina — Pizzas artesanales</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #2b2118; line-height: 1.6; background: #faf5ef; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { background: linear-gradient(135deg, #7a1f1f, #b03a2e); color: #fff; padding: 56px 0 48px; text-align: center; }
+  header h1 { font-size: 2.6rem; letter-spacing: 1px; }
+  header p { font-size: 1.15rem; opacity: .95; margin-top: 8px; }
+  .badge { display: inline-block; background: #f5c542; color: #5a1f1f; font-weight: 700; padding: 4px 14px; border-radius: 20px; font-size: .85rem; margin-bottom: 14px; }
+  .btn { display: inline-block; background: #25d366; color: #fff; font-weight: 700; font-size: 1.1rem; padding: 14px 28px; border-radius: 8px; text-decoration: none; margin-top: 22px; }
+  .btn:hover { background: #1eb856; }
+  .btn-outline { background: #fff; color: #7a1f1f; border: 2px solid #7a1f1f; }
+  .btn-outline:hover { background: #f3e2e2; }
+  nav { background: #2b2118; padding: 10px 0; position: sticky; top: 0; }
+  nav .container { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
+  nav a { color: #f5e9d8; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: #f5c542; }
+  section { padding: 44px 0; }
+  h2 { font-size: 1.7rem; color: #7a1f1f; margin-bottom: 6px; text-align: center; }
+  .subtitle { text-align: center; color: #6b5a48; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #eadfcf; border-radius: 10px; padding: 20px; }
+  .card h3 { font-size: 1.15rem; color: #7a1f1f; }
+  .card p { color: #5c4a38; font-size: .95rem; margin: 6px 0 10px; }
+  .price { font-weight: 800; font-size: 1.15rem; color: #2b2118; }
+  .tag { display: inline-block; background: #f5c542; color: #5a1f1f; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 12px; margin-left: 6px; vertical-align: middle; }
+  .sizes { background: #fff; border: 1px solid #eadfcf; border-radius: 10px; padding: 20px; text-align: center; margin-bottom: 26px; }
+  .sizes span { display: inline-block; margin: 4px 12px; font-weight: 600; }
+  .info { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .info-box { background: #fff; border: 1px solid #eadfcf; border-radius: 10px; padding: 20px; }
+  .info-box h3 { color: #7a1f1f; margin-bottom: 8px; }
+  .cta { text-align: center; background: #2b2118; color: #fff; padding: 44px 20px; }
+  .cta h2 { color: #f5c542; }
+  .cta p { opacity: .9; margin-top: 6px; }
+  footer { text-align: center; padding: 22px 20px; color: #6b5a48; font-size: .9rem; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 40px 0 34px; }
+    .btn { width: 100%; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="badge">Horno de leña · Desde 2015</span>
+    <h1>Pizzería La Esquina</h1>
+    <p>Pizzas artesanales con masa fresca todos los días</p>
+    <a class="btn" href="https://wa.me/15551234567?text=Hola%2C%20quiero%20pedir%20una%20pizza%20de%20La%20Esquina">Pedir por WhatsApp</a>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <a href="#menu">Menú</a>
+    <a href="#extras">Extras</a>
+    <a href="#info">Horario y ubicación</a>
+    <a href="https://wa.me/15551234567">Pedir ahora</a>
+  </div>
+</nav>
+
+<section id="menu">
+  <div class="container">
+    <h2>Nuestro menú</h2>
+    <p class="subtitle">Masa casera, salsa de tomate natural y queso mozzarella fresco.</p>
+    <div class="sizes">
+      <strong>Tamaños:</strong>
+      <span>Personal (4 porciones) — $8</span>
+      <span>Mediana (6 porciones) — $12</span>
+      <span>Familiar (8 porciones) — $16</span><br>
+      <small>El precio de cada pizza es para tamaño mediana. Personal: $4 menos. Familiar: $4 más.</small>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Margarita</h3><p>Salsa de tomate, mozzarella fresca y albahaca.</p><span class="price">$11</span></div>
+      <div class="card"><h3>Pepperoni</h3><p>Pepperoni, mozzarella y orégano.</p><span class="price">$12</span></div>
+      <div class="card"><h3>Hawaiana</h3><p>Jamón, piña y mozzarella.</p><span class="price">$12</span></div>
+      <div class="card"><h3>Napolitana</h3><p>Tomate, mozzarella, anchoas y aceitunas negras.</p><span class="price">$11</span></div>
+      <div class="card"><h3>Cuatro Quesos</h3><p>Mozzarella, gorgonzola, parmesano y provolone.</p><span class="price">$14</span></div>
+      <div class="card"><h3>Pollo BBQ</h3><p>Pollo a la barbacoa, cebolla morada y cilantro.</p><span class="price">$13</span></div>
+      <div class="card"><h3>Vegetariana</h3><p>Pimientos, champiñones, cebolla, aceitunas y tomate.</p><span class="price">$12</span></div>
+      <div class="card"><h3>La Esquina<span class="tag">La favorita</span></h3><p>Pepperoni, jamón, salchicha, pimientos y champiñones. La especialidad de la casa.</p><span class="price">$15</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="extras" style="background:#fff;">
+  <div class="container">
+    <h2>Extras y bebidas</h2>
+    <p class="subtitle">Para acompañar tu pizza.</p>
+    <div class="grid">
+      <div class="card"><h3>Pan de ajo</h3><p>Crujiente, con mantequilla de ajo y parmesano.</p><span class="price">$4</span></div>
+      <div class="card"><h3>Alitas (6 piezas)</h3><p>Con salsa BBQ o picante, a tu elección.</p><span class="price">$7</span></div>
+      <div class="card"><h3>Ensalada fresca</h3><p>Lechuga, tomate, cebolla y aderezo de la casa.</p><span class="price">$5</span></div>
+      <div class="card"><h3>Refresco (500 ml)</h3><p>Cola, limón o naranja, frío.</p><span class="price">$2</span></div>
+      <div class="card"><h3>Cerveza</h3><p>Cerveza nacional, bien fría.</p><span class="price">$3</span></div>
+      <div class="card"><h3>Brownie de chocolate</h3><p>Con helado de vainilla.</p><span class="price">$4</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="container">
+    <h2>Horario y ubicación</h2>
+    <p class="subtitle">Ven a vernos o pide a domicilio.</p>
+    <div class="info">
+      <div class="info-box">
+        <h3>Horario</h3>
+        <p>Lunes a jueves: 11:00 – 22:00<br>
+        Viernes y sábado: 11:00 – 23:00<br>
+        Domingo: 12:00 – 21:00</p>
+      </div>
+      <div class="info-box">
+        <h3>Dónde estamos</h3>
+        <p>Av. Central 123, Centro<br>
+        Teléfono: (555) 123-4567<br>
+        WhatsApp: (555) 123-4567</p>
+      </div>
+      <div class="info-box">
+        <h3>Entrega a domicilio</h3>
+        <p>En 30–45 minutos en la zona centro.<br>
+        Pedido mínimo $10. También puedes recoger en tienda.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top: 28px;">
+      <a class="btn" href="https://wa.me/15551234567?text=Hola%2C%20quiero%20pedir%20una%20pizza%20de%20La%20Esquina">Pedir por WhatsApp</a>
+      <a class="btn btn-outline" href="tel:+15551234567">Llamar ahora</a>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>¿Hambre? Tu pizza está a un mensaje de distancia</h2>
+  <p>Escríbenos por WhatsApp y te la llevamos caliente a casa.</p>
+  <a class="btn" href="https://wa.me/15551234567?text=Hola%2C%20quiero%20pedir%20una%20pizza%20de%20La%20Esquina">Pedir ahora</a>
+</div>
+
+<footer>
+  Pizzería La Esquina · Av. Central 123, Centro · (555) 123-4567 · © 2026
+</footer>
+
+</body>
+</html>

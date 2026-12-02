@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alain Cruz — Freelance Web Developer</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1f2937; line-height: 1.6; background: #f8fafc; }
+  .container { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  header { background: linear-gradient(135deg, #0f2a43, #14639e); color: #fff; padding: 64px 0 56px; text-align: center; }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; background: #fff; color: #14639e; font-size: 2.2rem; font-weight: 800; line-height: 96px; margin: 0 auto 18px; }
+  header h1 { font-size: 2.4rem; }
+  header .role { font-size: 1.2rem; color: #bcd9ef; margin-top: 4px; }
+  header p { max-width: 620px; margin: 16px auto 0; opacity: .95; }
+  .btn { display: inline-block; background: #f59e0b; color: #1f2937; font-weight: 700; font-size: 1.05rem; padding: 13px 26px; border-radius: 8px; text-decoration: none; margin-top: 24px; }
+  .btn:hover { background: #d97706; color: #fff; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; margin-left: 10px; }
+  .btn-outline:hover { background: rgba(255,255,255,.15); }
+  nav { background: #0f2a43; padding: 10px 0; position: sticky; top: 0; }
+  nav .container { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
+  nav a { color: #cfe3f2; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: #f59e0b; }
+  section { padding: 48px 0; }
+  h2 { font-size: 1.7rem; color: #0f2a43; margin-bottom: 6px; text-align: center; }
+  .subtitle { text-align: center; color: #5b6b7c; margin-bottom: 28px; }
+  .work { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .project { background: #fff; border: 1px solid #dbe4ec; border-radius: 12px; padding: 24px; }
+  .project .thumb { height: 120px; border-radius: 8px; background: linear-gradient(135deg, #14639e, #38bdf8); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 1.2rem; margin-bottom: 16px; text-align: center; padding: 0 16px; }
+  .project .thumb.alt { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .project h3 { font-size: 1.25rem; color: #0f2a43; }
+  .project p { color: #5b6b7c; margin: 8px 0 14px; }
+  .project a { color: #14639e; font-weight: 700; text-decoration: none; }
+  .project a:hover { text-decoration: underline; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid #dbe4ec; border-radius: 12px; padding: 24px; text-align: center; }
+  .service h3 { color: #0f2a43; font-size: 1.2rem; }
+  .service .price { font-size: 1.6rem; font-weight: 800; color: #14639e; margin: 10px 0 6px; }
+  .service p { color: #5b6b7c; font-size: .95rem; }
+  .service .from { font-size: .85rem; color: #5b6b7c; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { background: #fff; border: 1px solid #dbe4ec; border-radius: 12px; padding: 22px; text-align: center; }
+  .step .num { display: inline-block; background: #14639e; color: #fff; width: 36px; height: 36px; line-height: 36px; border-radius: 50%; font-weight: 800; margin-bottom: 10px; }
+  .pay { background: #fff; border: 1px solid #dbe4ec; border-radius: 12px; padding: 24px; text-align: center; max-width: 640px; margin: 0 auto; }
+  .pay h3 { color: #0f2a43; margin-bottom: 8px; }
+  .pay p { color: #5b6b7c; }
+  .contact { text-align: center; }
+  .contact .email { font-size: 1.25rem; font-weight: 700; color: #14639e; text-decoration: none; }
+  .contact .email:hover { text-decoration: underline; }
+  .contact p { color: #5b6b7c; margin-top: 8px; }
+  .cta { text-align: center; background: #0f2a43; color: #fff; padding: 48px 20px; }
+  .cta h2 { color: #f59e0b; }
+  .cta p { opacity: .9; margin-top: 6px; }
+  footer { text-align: center; padding: 22px 20px; color: #5b6b7c; font-size: .9rem; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.9rem; }
+    header { padding: 44px 0 40px; }
+    .btn { width: 100%; text-align: center; margin-left: 0; }
+    .btn-outline { margin-top: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="avatar">AC</div>
+    <h1>Alain Cruz</h1>
+    <p class="role">Freelance Web Developer</p>
+    <p>I build fast, responsive websites for small businesses — landing pages, WordPress sites and custom web apps. Clean code, delivered in days, not weeks. I work in English and Spanish.</p>
+    <a class="btn" href="#work">See my work</a>
+    <a class="btn btn-outline" href="#contact">Contact me</a>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <a href="#work">Work</a>
+    <a href="#services">Services &amp; prices</a>
+    <a href="#process">How it works</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="work">
+  <div class="container">
+    <h2>Selected work</h2>
+    <p class="subtitle">Real, working web apps I built for real businesses.</p>
+    <div class="work">
+      <div class="project">
+        <div class="thumb">Tienda Pro</div>
+        <h3>Tienda Pro</h3>
+        <p>Offline-first store management web app for small shops: products, sales, customers and reports, working even without internet.</p>
+        <a href="https://alain314159.github.io/Tienda-ultima/" target="_blank" rel="noopener">View live demo →</a>
+      </div>
+      <div class="project">
+        <div class="thumb alt">Pizzería Pro</div>
+        <h3>Pizzería Pro</h3>
+        <p>Ordering and daily management web app for a pizzeria: menu, orders, costs and end-of-day profit, all offline.</p>
+        <a href="https://alain314159.github.io/pizzeria-pro/" target="_blank" rel="noopener">View live demo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:#fff;">
+  <div class="container">
+    <h2>Services &amp; prices</h2>
+    <p class="subtitle">Prices from 50 USDT. The final quote depends on the design and features you need.</p>
+    <div class="services">
+      <div class="service">
+        <h3>Landing page</h3>
+        <div class="price">50–100 USDT</div>
+        <p>One-page website to present your business, show your products or services, and get customers calling or messaging you.</p>
+      </div>
+      <div class="service">
+        <h3>Simple website</h3>
+        <div class="price">150–300 USDT</div>
+        <p>Multi-section website with your content, photos, contact form, map and WhatsApp button. Ideal for restaurants, shops and salons.</p>
+      </div>
+      <div class="service">
+        <h3>Logo design</h3>
+        <div class="price">25–50 USDT</div>
+        <p>Clean, modern logo for your business, delivered in the formats you need for web, print and social media.</p>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top: 24px; color:#5b6b7c;">Also available: WordPress fixes, English–Spanish translation and data entry. Ask for a quote.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Simple, fast and transparent — no surprises.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Tell me about your business</h3><p>Send me a message with what you do and what you need on your website.</p></div>
+      <div class="step"><span class="num">2</span><h3>I build a preview</h3><p>I make a first version for you to see. You ask for changes until it looks right.</p></div>
+      <div class="step"><span class="num">3</span><h3>You approve, I deliver</h3><p>Delivery in 3–5 days for a standard site. 50% upfront, 50% on delivery.</p></div>
+    </div>
+    <div class="pay" style="margin-top: 28px;">
+      <h3>Payment</h3>
+      <p>Payment in USDT (crypto). I will send you the payment details by message once we agree on the project. 50% to start, 50% when your website is live.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#fff;">
+  <div class="container contact">
+    <h2>Contact</h2>
+    <p class="subtitle">Tell me about your project — I usually reply within 24 hours.</p>
+    <a class="email" href="mailto:alaincruz446@gmail.com">alaincruz446@gmail.com</a>
+    <p>Available for freelance work · English and Spanish · Worldwide, remote</p>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Need a website for your business?</h2>
+  <p>Send me a message today and get your preview this week.</p>
+  <a class="btn" href="mailto:alaincruz446@gmail.com">Email me</a>
+</div>
+
+<footer>
+  © 2026 Alain Cruz — Freelance Web Developer
+</footer>
+
+</body>
+</html>
