@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G & G Roofing — Roofing in Denver, CO</title>
+<meta name="description" content="G & G Roofing — Roofing in Denver. Roofing experts. Free inspections, honest prices, and roofs built to last decades.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #7f1d1d; --teal-dark: #450a0a; --teal-light: #fee2e2;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #7f1d1d, #b45309); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #7f1d1d, #b45309); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #7f1d1d, #b45309); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">G & G Roofing</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20roof%20inspection">Get a free inspection</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Roofing in Denver</p>
+    <h1>A roof that protects your home for decades.</h1>
+    <p class="sub">Repairs, replacements and storm damage help from a local crew. Free inspection, honest price in writing, and a warranty you can hold us to.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20roof%20inspection">Get a free inspection</a>
+      <a class="btn btn-outline" href="tel:+17203285314">Call (720) 328-5314</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 1,200+ homeowners &middot; 22 years serving Denver &middot; Free inspections</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">22+</div><p>years on roofs</p></div>
+      <div class="stat"><div class="num">3,400+</div><p>roofs repaired &amp; replaced</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">Free</div><p>inspection &amp; estimate</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Every project starts with a free inspection and a written estimate — no pressure, no obligation.</p>
+    <div class="services">
+      <div class="service"><h3>Roof Repair</h3><div class="price">from $250</div><p>Leaks, missing shingles and flashing fixed fast, before small damage becomes big damage.</p></div>
+      <div class="service"><h3>Full Roof Replacement</h3><div class="price">from $8,500</div><p>Tear-off and new roof in 1–3 days, with cleanup so thorough you'll barely know we were there.</p></div>
+      <div class="service"><h3>Free Roof Inspection</h3><div class="price">Free</div><p>A full check of shingles, flashing and gutters, with photos and an honest report.</p></div>
+      <div class="service"><h3>Gutter Installation</h3><div class="price">from $600</div><p>Seamless gutters that actually move water away from your foundation.</p></div>
+      <div class="service"><h3>Storm Damage Help</h3><div class="price">Free consult</div><p>We document the damage, meet the adjuster with you, and handle the paperwork.</p></div>
+      <div class="service"><h3>Shingle Replacement</h3><div class="price">from $180</div><p>Matching shingles replaced so the repair blends in, not stands out.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no roofing jargon.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Book a free inspection</h3><p>Message us on WhatsApp or call. We climb up, you stay safely on the ground.</p></div>
+      <div class="step"><span class="num">2</span><h3>Get a written estimate</h3><p>Photos of the problem, a clear price, and your options — repair or replace.</p></div>
+      <div class="step"><span class="num">3</span><h3>We build &amp; clean up</h3><p>Roof done, yard spotless, and a warranty in writing when we leave.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What homeowners say</h2>
+    <p class="subtitle">Real words from roofs we've saved.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They found the leak two other companies missed, fixed it for half the price, and the yard was spotless."</p><footer>Gregory N.<small>Leak repair</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"New roof in two days. The crew was polite, the price never moved, and they even cleaned the gutters."</p><footer>Michelle A.<small>Full roof replacement</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"After the storm they met the insurance adjuster with me and handled everything. I just signed."</p><footer>Carlos V.<small>Storm damage claim</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Recent work</h2>
+    <p class="subtitle">A look at roofs we've finished — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">New shingle roof</div>
+      <div class="shot two">#b45309</div>
+      <div class="shot three">Gutter install</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">Written estimates after a free inspection. The price in the estimate is the price you pay.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Roof inspection</td><td>Free</td></tr>
+      <tr><td>Shingle replacement</td><td>from $180</td></tr>
+      <tr><td>Roof repair</td><td>from $250</td></tr>
+      <tr><td>Gutter installation</td><td>from $600</td></tr>
+      <tr><td>Full roof replacement</td><td>from $8,500</td></tr>
+    </table>
+    <p class="price-note">Financing available. 10-year workmanship warranty.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things homeowners always ask us.</p>
+    <details><summary>How do I know if my roof needs replacing?</summary><p>Curling or missing shingles, granules in the gutters, or leaks in more than one spot are the usual signs. Our free inspection gives you the honest answer.</p></details>
+    <details><summary>How long does a full replacement take?</summary><p>Most homes take 1–3 days, weather permitting. We protect your landscaping and clean up every day.</p></details>
+    <details><summary>Do you help with insurance claims?</summary><p>Yes — we document the damage, meet your adjuster on site, and handle the paperwork with you.</p></details>
+    <details><summary>What warranty do you offer?</summary><p>10 years on our workmanship, plus the manufacturer's warranty on materials — up to 25 years on shingles.</p></details>
+    <details><summary>Do you work in bad weather?</summary><p>We never tear off a roof when rain is coming. Your home stays dry at every step of the job.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Worried about your roof? Check it free.</h2>
+      <p>Book a free inspection — no obligation, no pressure, just an honest answer.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20roof%20inspection">Book my free inspection on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Free inspections Monday to Saturday — storm response 24/7.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Denver, CO<br><a href="https://maps.google.com/?q=123+Main+Street+Denver" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Storm line: 24/7</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+17203285314">(720) 328-5314</a><br>Email: <a href="mailto:roofing.gng@gmail.com">roofing.gng@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 G & G Roofing — Roofing in Denver, CO.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20roof%20inspection">&#128172; Get a free inspection</a>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indy Volt Electric — Electrical in Indianapolis, IN</title>
+<meta name="description" content="Indy Volt Electric — Electrical in Indianapolis. Licensed electricians. Safe, code-compliant work with upfront prices and a warranty on every job.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #b45309; --teal-dark: #78350f; --teal-light: #fef3c7;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #b45309, #d97706); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #b45309, #d97706); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #b45309, #d97706); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Indy Volt Electric</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20an%20electrician">Get a free quote</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Electrical in Indianapolis</p>
+    <h1>Safe power, done right the first time.</h1>
+    <p class="sub">Licensed electricians for repairs, upgrades and installs. Upfront prices, clean work, and every job inspected and guaranteed.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20an%20electrician">Get a free quote</a>
+      <a class="btn btn-outline" href="tel:+13179950456">Call (317) 995-0456</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 1,500+ customers &middot; 16 years serving Indianapolis &middot; Licensed &amp; insured</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">16+</div><p>years on the job</p></div>
+      <div class="stat"><div class="num">8,200+</div><p>jobs completed</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">Same-week</div><p>most jobs scheduled</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Every job starts with a free quote and a safety check — the price we say is the price you pay.</p>
+    <div class="services">
+      <div class="service"><h3>Panel Upgrade</h3><div class="price">from $1,800</div><p>Old fuse box or overloaded panel replaced with a safe, modern breaker panel.</p></div>
+      <div class="service"><h3>Outlet &amp; Switch Install</h3><div class="price">from $95</div><p>New outlets, USB outlets, dimmers and switches — neatly installed, no mess.</p></div>
+      <div class="service"><h3>Lighting Install</h3><div class="price">from $120</div><p>Recessed lights, chandeliers and outdoor lighting that make the room look new.</p></div>
+      <div class="service"><h3>EV Charger Install</h3><div class="price">from $650</div><p>Home EV charger installed and permitted, so you charge overnight at home.</p></div>
+      <div class="service"><h3>Ceiling Fan Install</h3><div class="price">$150</div><p>Fan supplied or yours, installed safely and balanced so it never wobbles.</p></div>
+      <div class="service"><h3>Safety Inspection</h3><div class="price">$99</div><p>A full check of your panel, wiring and outlets — and a written report of what needs attention.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no electrical jargon.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Tell us what you need</h3><p>Message us on WhatsApp or call — a photo of the panel helps a lot.</p></div>
+      <div class="step"><span class="num">2</span><h3>Get a fixed price</h3><p>We quote upfront, including parts and permit fees. No surprises.</p></div>
+      <div class="step"><span class="num">3</span><h3>We install &amp; test</h3><p>Work done to code, tested in front of you, and cleaned up after.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="subtitle">Real words from homes we've powered up.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They upgraded our 40-year-old panel in one day. Everything labeled, everything tested, no dust left behind."</p><footer>Karen D.<small>Panel upgrade</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The quote was the final price. The EV charger works perfectly and they handled the permit."</p><footer>Marcus L.<small>EV charger install</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Found a wiring problem two other electricians missed. Honest, careful, and fast."</p><footer>Priya S.<small>Safety inspection</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Recent work</h2>
+    <p class="subtitle">A look at jobs we've finished — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">New breaker panel</div>
+      <div class="shot two">#d97706</div>
+      <div class="shot three">EV charger install</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">Flat-rate pricing, parts included in the quote. Permit fees shown separately, never hidden.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Safety inspection</td><td>$99</td></tr>
+      <tr><td>Outlet &amp; switch install</td><td>from $95</td></tr>
+      <tr><td>Ceiling fan install</td><td>$150</td></tr>
+      <tr><td>EV charger install</td><td>from $650</td></tr>
+      <tr><td>Panel upgrade</td><td>from $1,800</td></tr>
+    </table>
+    <p class="price-note">Free estimates. 2-year warranty on labor.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things homeowners always ask us.</p>
+    <details><summary>Are you licensed and insured?</summary><p>Yes, fully licensed and insured. We show our license number on every quote and pull permits when the job needs one.</p></details>
+    <details><summary>How do I know if my panel needs replacing?</summary><p>Flickering lights, breakers that trip often, or a fuse box older than 25 years are the usual signs. Our $99 inspection tells you for sure.</p></details>
+    <details><summary>Do you handle permits?</summary><p>Yes — for panel upgrades and EV chargers we file the permit and schedule the inspection for you.</p></details>
+    <details><summary>How long does a panel upgrade take?</summary><p>Most homes take one day. Power is off for a few hours — we plan it around your schedule.</p></details>
+    <details><summary>Do you guarantee your work?</summary><p>Every job carries a 2-year warranty on labor, plus the manufacturer's warranty on parts.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Don't guess with electricity.</h2>
+      <p>Message us now for a free quote — most jobs are scheduled the same week.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20an%20electrician">Get my free quote on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Quotes and scheduled work during business hours — emergencies answered 24/7.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Indianapolis, IN<br><a href="https://maps.google.com/?q=123+Main+Street+Indianapolis" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Emergency line: 24/7</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+13179950456">(317) 995-0456</a><br>Email: <a href="mailto:Indyvoltelectric@gmail.com">Indyvoltelectric@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Indy Volt Electric — Electrical in Indianapolis, IN.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20an%20electrician">&#128172; Get a free quote</a>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midtown Barbershop — Barbershop in St. Louis, MO</title>
+<meta name="description" content="Midtown Barbershop — Barbershop in St. Louis. Classic barbershop. Sharp cuts, hot towel shaves, and a chair that feels like home.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #44403c; --teal-dark: #292524; --teal-light: #e7e5e4;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #44403c, #78716c); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #44403c, #78716c); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #44403c, #78716c); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Midtown Barbershop</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20haircut">Book a chair</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Barbershop in St. Louis</p>
+    <h1>Sharp cuts. No waiting. No nonsense.</h1>
+    <p class="sub">Classic barbershop cuts, fades and hot towel shaves from barbers who know your name. Book online in a minute or just walk in.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20haircut">Book a chair</a>
+      <a class="btn btn-outline" href="tel:+13142245807">Call (314) 224-5807</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 2,400+ customers &middot; 14 years serving St. Louis &middot; Walk-ins welcome</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">14+</div><p>years cutting hair</p></div>
+      <div class="stat"><div class="num">30,000+</div><p>cuts delivered</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">Walk-ins</div><p>always welcome</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Every service includes a wash, a hot lather neck shave and a style finish — no add-on surprises.</p>
+    <div class="services">
+      <div class="service"><h3>Classic Haircut</h3><div class="price">$25</div><p>A clean, precise cut tailored to your style — finished with a wash and styling.</p></div>
+      <div class="service"><h3>Skin Fade</h3><div class="price">$28</div><p>A sharp, blended fade done right, with crisp lines and a clean finish.</p></div>
+      <div class="service"><h3>Beard Trim</h3><div class="price">$15</div><p>Shaped, lined up and oiled — your beard, looking like it means business.</p></div>
+      <div class="service"><h3>Hot Towel Shave</h3><div class="price">$30</div><p>The old-school ritual: hot towels, straight razor, and the smoothest shave of your life.</p></div>
+      <div class="service"><h3>Cut + Beard Combo</h3><div class="price">$35</div><p>The full service — haircut and beard trim together, and you save $5.</p></div>
+      <div class="service"><h3>Kids' Cut</h3><div class="price">$18</div><p>Patient, friendly cuts for the little ones — first haircut certificate included.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no waiting around.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Book or walk in</h3><p>Message us on WhatsApp or just come by — walk-ins are always welcome.</p></div>
+      <div class="step"><span class="num">2</span><h3>Take your chair</h3><p>Tell your barber what you want, or trust us to make you look sharp.</p></div>
+      <div class="step"><span class="num">3</span><h3>Walk out fresh</h3><p>Styled, finished, and ready. Next appointment booked before you leave.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="subtitle">Real words from chairs we've filled.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Best fade in town, hands down. I've tried five other shops and this is the only one I trust now."</p><footer>Andre J.<small>Regular since 2021</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The hot towel shave is a whole experience. I come every two weeks and never want it to end."</p><footer>Mike R.<small>Hot towel shave</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They cut my son's hair with so much patience. He actually asks to go back."</p><footer>Tanya W.<small>Mom of a 6-year-old</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Fresh cuts</h2>
+    <p class="subtitle">A look at our work — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">Skin fade</div>
+      <div class="shot two">#78716c</div>
+      <div class="shot three">The shop</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">One price, everything included. No tips expected, always appreciated.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Beard trim</td><td>$15</td></tr>
+      <tr><td>Kids' cut</td><td>$18</td></tr>
+      <tr><td>Classic haircut</td><td>$25</td></tr>
+      <tr><td>Skin fade</td><td>$28</td></tr>
+      <tr><td>Hot towel shave</td><td>$30</td></tr>
+      <tr><td>Cut + beard combo</td><td>$35</td></tr>
+    </table>
+    <p class="price-note">Walk-ins welcome. Appointments skip the wait.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things customers always ask us.</p>
+    <details><summary>Do I need an appointment?</summary><p>No — walk-ins are always welcome. Booking ahead just skips the wait.</p></details>
+    <details><summary>How long does a haircut take?</summary><p>About 30 minutes for a cut, 45 for a cut and beard. The hot towel shave takes about 40.</p></details>
+    <details><summary>Can I ask for a specific barber?</summary><p>Yes — book with your favorite by name on WhatsApp and we'll hold their chair for you.</p></details>
+    <details><summary>Do you cut kids' hair?</summary><p>Yes, all ages. First haircuts get a certificate and a photo for the fridge.</p></details>
+    <details><summary>What payment do you take?</summary><p>Cash and cards. Tips are never expected, always appreciated.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Ready to look sharp?</h2>
+      <p>Book your chair now — it takes one minute, and most slots are open the same week.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20haircut">Book my chair on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Walk-ins welcome — booking ahead skips the wait.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>St. Louis, MO<br><a href="https://maps.google.com/?q=123+Main+Street+St. Louis" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 9:00 AM – 7:00 PM<br>Saturday: 8:00 AM – 6:00 PM<br>Sunday: Closed</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+13142245807">(314) 224-5807</a><br>Email: <a href="mailto:314barbershop@gmail.com">314barbershop@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Midtown Barbershop — Barbershop in St. Louis, MO.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20haircut">&#128172; Book a chair</a>
+
+</body>
+</html>

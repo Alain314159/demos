@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JB Plumbing Solutions Inc — Plumbing in Fresno, CA</title>
+<meta name="description" content="JB Plumbing Solutions Inc — Plumbing in Fresno. Licensed plumbers. Fast response, upfront flat-rate prices, and every repair backed by our warranty.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #1d4ed8; --teal-dark: #1e40af; --teal-light: #dbeafe;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #1d4ed8, #0ea5e9); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #1d4ed8, #0ea5e9); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #1d4ed8, #0ea5e9); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">JB Plumbing Solutions Inc</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20plumber">Get a free quote</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Plumbing in Fresno</p>
+    <h1>Leaks fixed fast — priced before we start.</h1>
+    <p class="sub">Licensed, insured plumbers with upfront flat-rate prices. No hourly surprises, no mess left behind, and every repair backed by our warranty.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20plumber">Get a free quote</a>
+      <a class="btn btn-outline" href="tel:+15595583247">Call (559) 558-3247</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 1,800+ customers &middot; 18 years serving Fresno &middot; 60-minute emergency response</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">18+</div><p>years fixing pipes</p></div>
+      <div class="stat"><div class="num">9,500+</div><p>jobs completed</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">60 min</div><p>emergency response</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we fix for you</h2>
+    <p class="subtitle">Every job starts with a free, honest quote — the price we say is the price you pay.</p>
+    <div class="services">
+      <div class="service"><h3>Drain Unclogging</h3><div class="price">$89</div><p>Slow drains, clogs and backups cleared the same day, with a camera check if it keeps coming back.</p></div>
+      <div class="service"><h3>Leak Repair</h3><div class="price">from $120</div><p>Hidden leaks found fast with detection tools, fixed properly so they don't come back.</p></div>
+      <div class="service"><h3>Water Heater Install</h3><div class="price">from $850</div><p>New tank or tankless heater installed in one day, old unit hauled away for free.</p></div>
+      <div class="service"><h3>Toilet Repair</h3><div class="price">$99</div><p>Running, leaking or rocking toilets fixed on the spot — most in under an hour.</p></div>
+      <div class="service"><h3>Faucet Replacement</h3><div class="price">from $150</div><p>New kitchen or bathroom faucets supplied and fitted, with a clean finish.</p></div>
+      <div class="service"><h3>Emergency Plumbing</h3><div class="price">24/7</div><p>Burst pipe or flooding at 2 AM? We answer and send someone right away.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no plumbing jargon.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Tell us the problem</h3><p>Message us on WhatsApp or call — a photo of the leak helps a lot.</p></div>
+      <div class="step"><span class="num">2</span><h3>Get a fixed price</h3><p>We quote upfront before any work starts. No hourly meter running.</p></div>
+      <div class="step"><span class="num">3</span><h3>We fix it &amp; clean up</h3><p>Repaired, tested, and the area left cleaner than we found it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="subtitle">Real words from homes we've un-flooded.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Pipe burst on a Sunday night. They were here in 45 minutes and the price was exactly what they quoted on the phone."</p><footer>Robert K.<small>Emergency pipe repair</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"No more mystery pricing. They showed me the quote, fixed the leak, and even cleaned up the mess."</p><footer>Angela M.<small>Kitchen leak repair</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Our water heater died in winter. New one installed the same day and the old one taken away."</p><footer>Tom &amp; Lisa H.<small>Water heater replacement</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Recent work</h2>
+    <p class="subtitle">A look at jobs we've finished — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">Bathroom remodel plumbing</div>
+      <div class="shot two">#0ea5e9</div>
+      <div class="shot three">Kitchen faucet install</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">Flat-rate pricing. The quote you get is the price you pay — no hourly surprises.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Drain unclogging</td><td>$89</td></tr>
+      <tr><td>Leak repair</td><td>from $120</td></tr>
+      <tr><td>Toilet repair</td><td>$99</td></tr>
+      <tr><td>Faucet replacement</td><td>from $150</td></tr>
+      <tr><td>Water heater install</td><td>from $850</td></tr>
+    </table>
+    <p class="price-note">Free estimates. 1-year warranty on all repairs.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things homeowners always ask us.</p>
+    <details><summary>How fast can you come for an emergency?</summary><p>Usually within 60 minutes in Fresno. We keep vans on the road 24/7 for burst pipes and flooding.</p></details>
+    <details><summary>Do you charge by the hour?</summary><p>No — we quote a flat price before we start, so you never watch a clock ticking.</p></details>
+    <details><summary>Are you licensed and insured?</summary><p>Yes, fully licensed and insured. We show our license number on every quote.</p></details>
+    <details><summary>Do you guarantee your work?</summary><p>Every repair carries a 1-year warranty on parts and labor. If it fails, we come back free.</p></details>
+    <details><summary>Can you find a hidden leak?</summary><p>Yes — we use acoustic and camera detection to find leaks inside walls and under floors without tearing everything up.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Got a leak? Don't wait.</h2>
+      <p>Small leaks become big bills. Message us now — a free quote takes two minutes.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20plumber">Get my free quote on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Emergencies 24/7 — regular hours for quotes and scheduled work.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Fresno, CA<br><a href="https://maps.google.com/?q=123+Main+Street+Fresno" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Emergency line: 24/7</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+15595583247">(559) 558-3247</a><br>Email: <a href="mailto:jbplumbingsolutions77@gmail.com">jbplumbingsolutions77@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 JB Plumbing Solutions Inc — Plumbing in Fresno, CA.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20a%20plumber">&#128172; Get a free quote</a>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A-Rod's Landscaping — Landscaping in Knoxville, TN</title>
+<meta name="description" content="A-Rod's Landscaping — Landscaping in Knoxville. Landscaping and lawn care. Reliable weekly service, honest prices, and a yard you'll be proud of.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #15803d; --teal-dark: #14532d; --teal-light: #dcfce7;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #15803d, #65a30d); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #15803d, #65a30d); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #15803d, #65a30d); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">A-Rod's Landscaping</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20landscaping%20help">Get a free quote</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Landscaping in Knoxville</p>
+    <h1>A yard you'll actually enjoy.</h1>
+    <p class="sub">Lawn care, garden design and cleanups from a crew that shows up on time and leaves everything spotless. Free quotes, honest prices.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20landscaping%20help">Get a free quote</a>
+      <a class="btn btn-outline" href="tel:+14078189534">Call (407) 818-9534</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 900+ customers &middot; 12 years serving Knoxville &middot; Weekly &amp; one-time service</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">12+</div><p>years making yards beautiful</p></div>
+      <div class="stat"><div class="num">6,800+</div><p>lawns maintained</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">Weekly</div><p>reliable service</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Free quotes on every job — the price we say is the price you pay.</p>
+    <div class="services">
+      <div class="service"><h3>Lawn Mowing</h3><div class="price">from $45</div><p>Weekly or biweekly mowing, edging and blowing — your lawn, always looking sharp.</p></div>
+      <div class="service"><h3>Garden Design</h3><div class="price">from $300</div><p>A planting plan that fits your soil, sun and budget, installed by our crew.</p></div>
+      <div class="service"><h3>Hedge Trimming</h3><div class="price">from $80</div><p>Hedges and shrubs shaped cleanly, clippings hauled away the same day.</p></div>
+      <div class="service"><h3>Mulch &amp; Flower Beds</h3><div class="price">from $150</div><p>Fresh mulch, new beds and seasonal flowers that make the front yard pop.</p></div>
+      <div class="service"><h3>Irrigation Install</h3><div class="price">from $900</div><p>A sprinkler system that waters while you sleep — and stops when it rains.</p></div>
+      <div class="service"><h3>Seasonal Cleanup</h3><div class="price">$199</div><p>Leaves, branches and winter mess cleared out, so spring starts clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no gardening jargon.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Tell us about your yard</h3><p>Message us on WhatsApp or call — a photo of the yard helps a lot.</p></div>
+      <div class="step"><span class="num">2</span><h3>Get a free quote</h3><p>We visit, measure, and quote a fixed price. No obligation.</p></div>
+      <div class="step"><span class="num">3</span><h3>Enjoy your yard</h3><p>We do the work, haul everything away, and keep coming back on schedule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="subtitle">Real words from yards we've transformed.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They've mowed our lawn every week for two years. Same day, same quality, and they always lock the gate."</p><footer>Nancy F.<small>Weekly lawn care</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Our front yard went from embarrassing to the best on the street. Neighbors keep asking who did it."</p><footer>Brian O.<small>Garden redesign</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The cleanup crew cleared three years of leaves in one morning. I didn't lift a finger."</p><footer>Rosa J.<small>Seasonal cleanup</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Recent work</h2>
+    <p class="subtitle">A look at yards we've transformed — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">Front yard redesign</div>
+      <div class="shot two">#65a30d</div>
+      <div class="shot three">Hedge shaping</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">Fixed quotes after a free visit. Recurring customers get a discount on every service.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Lawn mowing</td><td>from $45</td></tr>
+      <tr><td>Hedge trimming</td><td>from $80</td></tr>
+      <tr><td>Mulch &amp; flower beds</td><td>from $150</td></tr>
+      <tr><td>Seasonal cleanup</td><td>$199</td></tr>
+      <tr><td>Irrigation install</td><td>from $900</td></tr>
+    </table>
+    <p class="price-note">Free quotes. 10% off for weekly customers.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things homeowners always ask us.</p>
+    <details><summary>How often should my lawn be mowed?</summary><p>Weekly in the growing season, every two weeks in the cooler months. We set the schedule with you.</p></details>
+    <details><summary>Do you haul away the clippings and debris?</summary><p>Yes — every visit ends with a full cleanup. Nothing is left behind.</p></details>
+    <details><summary>Can you design a low-maintenance garden?</summary><p>That's our specialty. Native plants, mulch and drip irrigation mean less work for you all year.</p></details>
+    <details><summary>What happens if it rains on my service day?</summary><p>We shift to the next dry day and let you know in advance — you never have to chase us.</p></details>
+    <details><summary>Do you offer one-time cleanups?</summary><p>Yes — spring and fall cleanups, storm debris, and pre-sale yard makeovers.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Ready for a better yard?</h2>
+      <p>Message us for a free quote — most yards are quoted the same day.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20landscaping%20help">Get my free quote on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Free quotes Monday to Saturday — weekly service year-round.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Knoxville, TN<br><a href="https://maps.google.com/?q=123+Main+Street+Knoxville" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Sunday: Closed</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+14078189534">(407) 818-9534</a><br>Email: <a href="mailto:arodslandscaping@gmail.com">arodslandscaping@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 A-Rod's Landscaping — Landscaping in Knoxville, TN.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20need%20landscaping%20help">&#128172; Get a free quote</a>
+
+</body>
+</html>

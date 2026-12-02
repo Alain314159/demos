@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sherman Family Dentistry — Dental Clinic in Haynesville, LA</title>
+<meta name="description" content="Sherman Family Dentistry — Dental Clinic in Haynesville. Gentle family dentistry. Same-week appointments, clear prices before we start, and a team you'll actually like visiting.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #0f766e; --teal-dark: #115e59; --teal-light: #ccfbf1;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #0f766e, #14919b); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #0f766e, #14919b); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #0f766e, #14919b); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Sherman Family Dentistry</div>
+    <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20visit">Book a visit</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Dental Clinic in Haynesville</p>
+    <h1>A healthier smile, without the wait.</h1>
+    <p class="sub">Same-week appointments, gentle care, and clear prices before we start. No surprises, no lectures — just a dentist you'll actually like visiting.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20visit">Book a visit</a>
+      <a class="btn btn-outline" href="tel:+13186241880">Call (318) 624-1880</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 2,100+ patients &middot; 15 years serving Haynesville &middot; Most insurance accepted</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">15+</div><p>years caring for smiles</p></div>
+      <div class="stat"><div class="num">12,000+</div><p>happy patients</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average patient rating</p></div>
+      <div class="stat"><div class="num">Same-week</div><p>appointments, usually</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Every treatment starts with a clear plan and the price upfront — so you always know what you're getting and what it costs.</p>
+    <div class="services">
+      <div class="service"><h3>Checkup &amp; Cleaning</h3><div class="price">$89</div><p>A full exam, X-rays and a gentle clean, so you know exactly where your smile stands.</p></div>
+      <div class="service"><h3>Teeth Whitening</h3><div class="price">$199</div><p>Up to 8 shades whiter in a single visit — for weddings, photos, or just for you.</p></div>
+      <div class="service"><h3>Tooth Filling</h3><div class="price">from $120</div><p>Small, tooth-colored fillings done in one visit, so a little cavity never becomes a big problem.</p></div>
+      <div class="service"><h3>Invisalign</h3><div class="price">Free consult</div><p>Straighten your teeth without metal braces. See your future smile before you decide.</p></div>
+      <div class="service"><h3>Emergency Care</h3><div class="price">Same-day</div><p>Toothache, chipped tooth, lost crown — call in the morning, be seen the same day.</p></div>
+      <div class="service"><h3>Kids' Dentistry</h3><div class="price">$59</div><p>Gentle first visits that make kids ask to come back, not cry to stay home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no paperwork marathons.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Book in 1 minute</h3><p>Message us on WhatsApp or call. Pick a day that works for you.</p></div>
+      <div class="step"><span class="num">2</span><h3>Visit &amp; get a plan</h3><p>We examine, explain, and show you the price before anything starts.</p></div>
+      <div class="step"><span class="num">3</span><h3>Walk out smiling</h3><p>Treatment done, next visit booked, and no surprise bill afterwards.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What patients say</h2>
+    <p class="subtitle">Real words from people who used to dread the dentist.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"I used to dread the dentist. Now I actually keep my appointments — they explain everything and never rush me."</p><footer>Maria G.<small>Patient since 2019</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They showed me the price before starting. No surprise bill, no awkward conversation at the desk."</p><footer>James T.<small>Whitening + cleaning</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"My kids ask when we're going back. I never thought I'd say that about a dentist."</p><footer>Denise R.<small>Mom of two</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Real results</h2>
+    <p class="subtitle">A look at the smiles we've helped — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">Whitening results</div>
+      <div class="shot two">#14919b</div>
+      <div class="shot three">Your new smile</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">No hidden fees. If your insurance covers it, we check your coverage for free before your visit.</p>
+    <table>
+      <tr><th>Treatment</th><th>Price</th></tr>
+      <tr><td>Exam &amp; X-rays</td><td>$59</td></tr>
+      <tr><td>Cleaning</td><td>$89</td></tr>
+      <tr><td>Teeth whitening</td><td>$199</td></tr>
+      <tr><td>Filling</td><td>from $120</td></tr>
+      <tr><td>Invisalign</td><td>from $2,900</td></tr>
+    </table>
+    <p class="price-note">Prices before insurance. Most PPO plans accepted.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things new patients always ask us.</p>
+    <details><summary>Do you take my insurance?</summary><p>We accept most PPO plans. Send us a photo of your card on WhatsApp and we'll check your coverage for free before your visit.</p></details>
+    <details><summary>I'm nervous about the dentist. What do you do?</summary><p>You're not alone — about half our new patients say the same. We go at your pace, explain every step, and you can stop us at any time with a raised hand.</p></details>
+    <details><summary>How fast can I get an appointment?</summary><p>Usually the same week. Emergencies are seen the same day — call in the morning.</p></details>
+    <details><summary>Do you see kids?</summary><p>Yes, from age 3. First visits are short, gentle, and mostly about making them comfortable.</p></details>
+    <details><summary>What if I have a tooth emergency?</summary><p>Call us as soon as it happens. Toothache, chipped tooth or lost crown — we hold same-day slots for exactly this.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Ready to smile again?</h2>
+      <p>Book your visit today — it takes one minute, and most patients are seen the same week.</p>
+      <a class="btn" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20visit">Book your visit on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Walk-ins welcome when there's a free slot — booking ahead is safer.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Haynesville, LA<br><a href="https://maps.google.com/?q=123+Main+Street+Haynesville" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 2:00 PM<br>Sunday: Closed</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+13186241880">(318) 624-1880</a><br>Email: <a href="mailto:shermandentistry@gmail.com">shermandentistry@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15555550148">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Sherman Family Dentistry — Dental Clinic in Haynesville, LA.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15555550148?text=Hi%2C%20I%20want%20to%20book%20a%20visit">&#128172; Book a visit</a>
+
+</body>
+</html>
