@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DK Nails — Nail Salon in Austin, TX</title>
+<meta name="description" content="DK Nails — Nail Salon in Austin. Nail salon. Beautiful manicures, pedicures and nail art in a clean, relaxing space.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --teal: #be185d; --teal-dark: #831843; --teal-light: #fce7f3;
+    --amber: #f59e0b; --amber-dark: #d97706;
+    --ink: #1f2937; --muted: #5b6b7c; --line: #dbe4ec; --bg: #f8fafc;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { text-decoration: none; }
+  nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--teal-dark); }
+  .btn { display: inline-block; background: var(--amber); color: #1f2937; font-weight: 700; padding: 12px 24px; border-radius: 8px; }
+  .btn:hover { background: var(--amber-dark); color: #fff; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: var(--teal-dark); }
+  .btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+  .btn-outline:hover { background: var(--teal-light); }
+  header { background: linear-gradient(135deg, #be185d, #ec4899); color: #fff; padding: 72px 0 64px; }
+  header .eyebrow { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #e0f2fe; }
+  header h1 { font-size: 2.6rem; line-height: 1.15; margin: 12px 0 14px; max-width: 640px; }
+  header p.sub { font-size: 1.15rem; opacity: .95; max-width: 620px; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta .btn-outline { color: #fff; border-color: #fff; }
+  .hero-cta .btn-outline:hover { background: rgba(255,255,255,.15); }
+  .trust-line { margin-top: 22px; font-size: .95rem; opacity: .95; }
+  .trust-line b { color: #fde68a; }
+  section { padding: 56px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: 1.8rem; color: var(--teal-dark); text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; text-align: center; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px 12px; }
+  .stat .num { font-size: 2rem; font-weight: 800; color: var(--teal); }
+  .stat p { color: var(--muted); font-size: .95rem; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .service { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .service h3 { color: var(--teal-dark); font-size: 1.2rem; }
+  .service .price { font-size: 1.4rem; font-weight: 800; color: var(--teal); margin: 8px 0 6px; }
+  .service p { color: var(--muted); font-size: .95rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .step { text-align: center; padding: 8px; }
+  .step .num { display: inline-block; background: var(--teal); color: #fff; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
+  .step h3 { color: var(--teal-dark); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: .95rem; }
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .quote .stars { color: var(--amber-dark); font-size: 1.1rem; letter-spacing: 2px; }
+  .quote p { margin: 10px 0 14px; font-style: italic; }
+  .quote footer { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+  .quote footer small { display: block; font-weight: 400; color: var(--muted); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .shot { border-radius: 12px; height: 170px; display: flex; align-items: flex-end; padding: 16px; color: #fff; font-weight: 700; background: linear-gradient(135deg, #be185d, #ec4899); }
+  .shot.two { background: linear-gradient(135deg, #7a1f1f, #e07856); }
+  .shot.three { background: linear-gradient(135deg, #1e3a5f, #60a5fa); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: var(--teal); color: #fff; }
+  td:last-child, th:last-child { text-align: right; font-weight: 700; color: var(--teal-dark); }
+  tr:last-child td { border-bottom: none; }
+  .price-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-weight: 700; color: var(--teal-dark); cursor: pointer; }
+  details p { color: var(--muted); margin-top: 8px; }
+  .final { background: linear-gradient(135deg, #be185d, #ec4899); color: #fff; text-align: center; padding: 64px 20px; border-radius: 16px; }
+  .final h2 { color: #fff; }
+  .final p { opacity: .95; max-width: 560px; margin: 10px auto 24px; }
+  .final .btn { font-size: 1.1rem; }
+  .visit { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .visit .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .visit h3 { color: var(--teal-dark); margin-bottom: 8px; }
+  .visit p, .visit a { color: var(--muted); }
+  .visit a { color: var(--teal); font-weight: 700; }
+  footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .float-cta { position: fixed; right: 16px; bottom: 16px; z-index: 60; background: #25d366; color: #fff; font-weight: 700; padding: 14px 20px; border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+  .float-cta:hover { background: #1da851; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    header { padding: 48px 0 40px; }
+    .hero-cta .btn { width: 100%; text-align: center; }
+    nav .btn { padding: 10px 16px; font-size: .95rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">DK Nails</div>
+    <a class="btn" href="https://wa.me/15123000965?text=Hi%2C%20I%20want%20to%20book%20an%20appointment">Book an appointment</a>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <p class="eyebrow">Nail Salon in Austin</p>
+    <h1>Beautiful nails, made to be noticed.</h1>
+    <p class="sub">Manicures, pedicures, gel and acrylics in a clean, relaxing salon. Book in a minute, leave with nails you'll keep showing off.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/15123000965?text=Hi%2C%20I%20want%20to%20book%20an%20appointment">Book an appointment</a>
+      <a class="btn btn-outline" href="tel:+15123000965">Call (512) 300 0965</a>
+    </div>
+    <p class="trust-line"><b>&#9733; 4.9</b> from 1,900+ customers &middot; 9 years serving Austin &middot; Walk-ins welcome</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">9+</div><p>years of beautiful nails</p></div>
+      <div class="stat"><div class="num">22,000+</div><p>manicures &amp; pedicures</p></div>
+      <div class="stat"><div class="num">4.9 &#9733;</div><p>average customer rating</p></div>
+      <div class="stat"><div class="num">Walk-ins</div><p>always welcome</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What we do for you</h2>
+    <p class="subtitle">Every service includes cuticle care, shaping and a relaxing massage — no hidden extras.</p>
+    <div class="services">
+      <div class="service"><h3>Classic Manicure</h3><div class="price">$25</div><p>Shaping, cuticle care, a relaxing hand massage and your perfect polish.</p></div>
+      <div class="service"><h3>Spa Pedicure</h3><div class="price">$35</div><p>Soak, scrub, massage and polish — the hour that's all about you.</p></div>
+      <div class="service"><h3>Gel Nails</h3><div class="price">$45</div><p>Chip-free shine that lasts 2–3 weeks, in any color you can imagine.</p></div>
+      <div class="service"><h3>Acrylic Full Set</h3><div class="price">$55</div><p>Length, shape and strength — your dream nails, built to last.</p></div>
+      <div class="service"><h3>Nail Art</h3><div class="price">from $10</div><p>Hand-painted designs, French tips, glitter or gems — your nails, your art.</p></div>
+      <div class="service"><h3>Deluxe Spa Pedicure</h3><div class="price">$50</div><p>The full ritual: hot stones, paraffin, extended massage and perfect polish.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How it works</h2>
+    <p class="subtitle">Three steps, no fuss.</p>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Book or walk in</h3><p>Message us on WhatsApp or just come by — walk-ins are always welcome.</p></div>
+      <div class="step"><span class="num">2</span><h3>Pick your style</h3><p>Browse colors and designs with your technician, or bring a photo of what you want.</p></div>
+      <div class="step"><span class="num">3</span><h3>Leave glowing</h3><p>Relaxed, polished, and with nails you'll keep showing off all week.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="subtitle">Real words from nails we've made beautiful.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"My gel manicure lasted three weeks without a single chip. I've never had that anywhere else."</p><footer>Jessica L.<small>Gel nails</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The spa pedicure is my monthly treat. An hour of pure calm — and my feet look amazing."</p><footer>Maria S.<small>Spa pedicure</small></footer></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"They recreated a design from a photo perfectly. I get compliments on my nails every single day."</p><footer>Aisha K.<small>Nail art</small></footer></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Our work</h2>
+    <p class="subtitle">A look at nails we've done — your photos go here.</p>
+    <div class="gallery">
+      <div class="shot">Gel manicure</div>
+      <div class="shot two">#ec4899</div>
+      <div class="shot three">Spa pedicure</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Clear prices</h2>
+    <p class="subtitle">One price per service, everything included. Soak-off and removal priced separately.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Classic manicure</td><td>$25</td></tr>
+      <tr><td>Spa pedicure</td><td>$35</td></tr>
+      <tr><td>Gel nails</td><td>$45</td></tr>
+      <tr><td>Deluxe spa pedicure</td><td>$50</td></tr>
+      <tr><td>Acrylic full set</td><td>$55</td></tr>
+    </table>
+    <p class="price-note">Walk-ins welcome. Appointments skip the wait.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:720px;">
+    <h2>Questions? Answered.</h2>
+    <p class="subtitle">The things customers always ask us.</p>
+    <details><summary>Do I need an appointment?</summary><p>No — walk-ins are welcome. Booking ahead just skips the wait, especially on weekends.</p></details>
+    <details><summary>How long do gel nails last?</summary><p>Usually 2–3 weeks without chipping, when applied and cared for properly.</p></details>
+    <details><summary>Can you recreate a design from a photo?</summary><p>Yes — bring a photo or send it on WhatsApp before your visit and we'll tell you what it costs.</p></details>
+    <details><summary>Is everything sterilized?</summary><p>Yes — all tools are hospital-grade sterilized, and files and buffers are single-use.</p></details>
+    <details><summary>What if a nail breaks after my visit?</summary><p>Come back within 5 days and we fix it free of charge.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="final">
+      <h2>Ready for beautiful nails?</h2>
+      <p>Book your appointment now — it takes one minute, and most slots are open the same week.</p>
+      <a class="btn" href="https://wa.me/15123000965?text=Hi%2C%20I%20want%20to%20book%20an%20appointment">Book my appointment on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Visit us</h2>
+    <p class="subtitle">Walk-ins welcome — booking ahead skips the wait.</p>
+    <div class="visit">
+      <div class="card"><h3>Address</h3><p>123 Main Street<br>Austin, TX<br><a href="https://maps.google.com/?q=123+Main+Street+Austin" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+      <div class="card"><h3>Hours</h3><p>Monday – Saturday: 9:00 AM – 7:00 PM<br>Sunday: 11:00 AM – 5:00 PM</p></div>
+      <div class="card"><h3>Contact</h3><p>Phone: <a href="tel:+15123000965">(512) 300 0965</a><br>Email: <a href="mailto:dknails78753@gmail.com">dknails78753@gmail.com</a><br>WhatsApp: <a href="https://wa.me/15123000965">Message us &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 DK Nails — Nail Salon in Austin, TX.<br>
+  <small>Demo website — sample text, prices, photos and reviews, to be replaced with the business's own.</small>
+</footer>
+
+<a class="float-cta" href="https://wa.me/15123000965?text=Hi%2C%20I%20want%20to%20book%20an%20appointment">&#128172; Book an appointment</a>
+
+</body>
+</html>
